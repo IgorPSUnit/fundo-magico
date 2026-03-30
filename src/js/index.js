@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const preview = document.getElementById("preview-section");
 
         try {
-            const response = await fetch("https://igorps.app.n8n.cloud/webhook-test/04034b9c-82bd-4a82-9286-0846c890ef0a",{
+            const response = await fetch("https://igorps.app.n8n.cloud/webhook/04034b9c-82bd-4a82-9286-0846c890ef0a",{
                 method: "POST",
                 headers: { 'Content-Type': "application/json" },
                 body: JSON.stringify({ description})
